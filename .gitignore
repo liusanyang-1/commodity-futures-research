@@ -1,0 +1,14 @@
+**/data/*.csv
+!**/data/*.schema.csv
+**/results/*trades.csv
+**/results/*events.csv
+**/results/*stage1.csv
+**/results/*nav.csv
+**/results/*filter.csv
+**/results/*switches.csv
+**/results/*forecasts.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+*.zip
